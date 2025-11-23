@@ -1,0 +1,80 @@
+body {
+  background-color: #3a3838; /* A dark gray */
+}
+.certificate-preview {
+  position: relative;
+  width: 800px;          /* match your certificate image width */
+  height: 565px;         /* match your certificate image height */
+  margin: 20px auto;
+  overflow: hidden;
+  border: 2px solid #ccc;
+  background: #fff;
+}
+
+.certificate-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 800px;
+  height: 565px;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.text-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 800px;
+  height: 565px;
+  z-index: 2;
+  text-align: center;
+  color: #333;
+  font-family: "Times New Roman", serif;
+}
+
+.recipient-name {
+  position: absolute;
+  top: 300px;    
+  left: 400px;
+  transform: translate(-50%, -50%);
+  font-size: 36px;
+  font-weight: bold;
+  color: #b58900;
+  white-space: nowrap;  
+}
+
+.message {
+  position: absolute;
+  top: 348px;
+  left: 400px;
+  transform: translate(-50%, -50%);
+  width: 500px;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.signatures {
+  position: absolute;
+  bottom: 70px;   /* adjust vertical spacing */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 500px;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  font-style: italic;
+}
+
+.signature-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.signature-image {
+  width: 120px;
+  height: 50px;
+  object-fit: contain;
+  margin-bottom: 5px;
+}
